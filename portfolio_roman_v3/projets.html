@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mes Projets | Roman Barta-Guillen</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Iosevka+Charon+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo"><img src="img/logo.svg" alt="Accueil" /></a
+      ><button
+        aria-expanded="false"
+        aria-controls="nav"
+        onclick="this.setAttribute('aria-expanded', nav.classList.toggle('open'))"
+      >
+        Menu
+      </button>
+      <nav id="nav">
+        <a href="index.html">Accueil</a><a href="projets.html" aria-current="page">Mes Projets</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Mes Projets</h1>
+      <div class="two">
+        <a class="card" href="affiche.html"
+          ><img src="img/38ab54.webp" alt="" class="" loading="lazy" /><span
+            ><b>Affiche Interactive</b><small>BUT 2 - 2026</small></span
+          ><em><img src="img/ai.svg" alt="" /><img src="img/id.svg" alt="" /></em></a
+        ><a class="card" href="dusceau.html"
+          ><img src="img/796086.webp" alt="" class="" loading="lazy" /><span
+            ><b>Dusceau Tatouage</b><small>BUT 1 - 2026</small></span
+          ><em><img src="img/ai.svg" alt="" /></em></a
+        ><a class="card" href="maze.html"
+          ><img src="img/874df3.webp" alt="" class="" loading="lazy" /><span
+            ><b>Maze : Gate of Hell</b><small>BUT 1 - 2025</small></span
+          ><em><img src="img/itch.svg" alt="" /></em></a
+        ><a class="card" href="tower.html"
+          ><img src="img/13e397.webp" alt="" class="" loading="lazy" /><span
+            ><b>Tower Defence</b><small>BUT 2 - 2026</small></span
+          ><em><img src="img/ai.svg" alt="" /></em
+        ></a>
+      </div>
+    </main>
+    <footer>
+      <img src="img/copy.svg" alt="© 2026 Roman Barta-Guillen" class="copy" /><a
+        href="mentions.html"
+        >Mentions légales</a
+      ><a href="contact.html">Me contacter</a>
+    </footer>
+  </body>
+</html>

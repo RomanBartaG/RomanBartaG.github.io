@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Affiche Intéractive | Roman Barta-Guillen</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Iosevka+Charon+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo"><img src="img/logo.svg" alt="Accueil" /></a
+      ><button
+        aria-expanded="false"
+        aria-controls="nav"
+        onclick="this.setAttribute('aria-expanded', nav.classList.toggle('open'))"
+      >
+        Menu
+      </button>
+      <nav id="nav">
+        <a href="index.html">Accueil</a><a href="projets.html">Mes Projets</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Affiche Intéractive</h1>
+      <p class="sub">Projet de graphisme et intégration web de deuxième année de BUT MMI</p>
+      <div class="box">
+        <p>
+          Pour l’un des projets de notre deuxième année en MMI, il nous a été demandé d’imaginer et
+          de concevoir une affiche interactive sur le thème de notre choix.
+        </p>
+        <p>
+          L’objectif était que l’affiche comporte un QR code menant à une animation intégrant
+          différentes interactions que nous aurions développées.
+        </p>
+      </div>
+      <div class="two">
+        <div>
+          <p>
+            Avec mon camarade Oihan Bergos, nous avons décidé de travailler autour de l’événement du
+            Jeton Pirate dans le jeu vidéo Fortnite. Lors de cet événement, les joueurs peuvent, en
+            ouvrant des coffres, avoir une chance de trouver un jeton qui leur donne accès
+            gratuitement à la boutique du jeu pendant 14 jours.
+          </p>
+          <p>
+            Notre ligne de conduite était de nous positionner comme une agence de communication
+            mandatée par Fortnite pour assurer la promotion de cet événement.
+          </p>
+          <p>
+            Nous avons donc créé cette affiche, qui illustre le besoin pour le joueur de s’accrocher
+            à sa quête et de forcer le destin afin d’obtenir ce fameux jeton.
+          </p>
+        </div>
+        <img src="img/a130dc.webp" alt="Affiche du Jeton Pirate" class="" loading="lazy" />
+      </div>
+      <div class="two">
+        <figure>
+          <img src="img/coffre-ferme.svg" alt="Coffre fermé" />
+          <figcaption>Design coffre fermé SVG</figcaption>
+        </figure>
+        <figure>
+          <img src="img/coffre-ouvert.svg" alt="Coffre ouvert" />
+          <figcaption>Design coffre ouvert SVG</figcaption>
+        </figure>
+      </div>
+      <div class="box">
+        <p>
+          Pour la partie interactive, nous avons créé un système de jeu de hasard dans lequel il
+          faut sélectionner un coffre. Celui-ci s&#x27;ouvre alors et nous donne une infime chance
+          d&#x27;obtenir le jeton pirate, exactement comme dans le jeu Fortnite (avec le même taux
+          d&#x27;obtention).
+        </p>
+        <p>
+          Lors du premier essai, afin d&#x27;inciter le joueur à rester et de le récompenser
+          d&#x27;avoir pris le temps de scanner le QR code, nous avons imaginé lui offrir un sac à
+          dos cosmétique à récupérer dans Fortnite à l&#x27;aide d&#x27;un code à saisir dans la
+          boutique (le code ne fonctionnait évidemment pas réellement).
+        </p>
+      </div>
+      <div class="three">
+        <img src="img/1c544a.webp" alt="Écran de l’animation" class="" loading="lazy" /><img
+          src="img/2e8f64.webp"
+          alt="Écran de l’animation"
+          class=""
+          loading="lazy"
+        /><img src="img/f7e8b0.webp" alt="Écran de l’animation" class="" loading="lazy" />
+      </div>
+    </main>
+    <footer>
+      <img src="img/copy.svg" alt="© 2026 Roman Barta-Guillen" class="copy" /><a
+        href="mentions.html"
+        >Mentions légales</a
+      ><a href="contact.html">Me contacter</a>
+    </footer>
+  </body>
+</html>

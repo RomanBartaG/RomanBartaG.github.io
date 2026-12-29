@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Accueil | Roman Barta-Guillen</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Iosevka+Charon+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo"><img src="img/logo.svg" alt="Accueil" /></a
+      ><button
+        aria-expanded="false"
+        aria-controls="nav"
+        onclick="this.setAttribute('aria-expanded', nav.classList.toggle('open'))"
+      >
+        Menu
+      </button>
+      <nav id="nav">
+        <a href="index.html" aria-current="page">Accueil</a><a href="projets.html">Mes Projets</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>Roman<br />Barta-Guillen</h1>
+        <p>Etudiant en création numérique et design graphique</p>
+        <div class="row">
+          <a class="btn" href="projets.html">Voir mes projets<i>→</i></a
+          ><a class="btn dark" href="contact.html">Me contacter<i>→</i></a>
+        </div>
+      </section>
+      <h2>A propos</h2>
+      <p class="stage">A la recherche d’un stage de 8 semaines du 19 avril au 11 juin.</p>
+      <div class="two about">
+        <img src="img/d7fa5c.webp" alt="Portrait de Roman" class="" loading="lazy" />
+        <div class="box">
+          <p>
+            Etudiant en deuxième année de BUT Métiers du Multimédia et de l’Internet (MMI) à Tarbes.
+            J’aime avant tout créer et donner vie à mes idées, qu’il s’agisse d’un dessin, d’une
+            vidéo ou d’un design numérique. Ce qui m’anime, c’est de laisser libre cours à mon
+            imagination, d’expérimenter et surtout de partager mes créations avec les autres.
+          </p>
+          <p>
+            Mon univers créatif puise son inspiration dans mes nombreuses passions : le sport, les
+            jeux vidéo, le cinéma et les séries. Des influences qui se retrouvent aussi bien dans
+            les thèmes que j’aborde que dans l’identité visuelle de mes différents projets.
+          </p>
+        </div>
+      </div>
+      <a class="btn big" href="cv.pdf" download="CV_Roman_Barta-Guillen.pdf"
+        >Télécharger mon CV ↑</a
+      >
+    </main>
+    <footer>
+      <img src="img/copy.svg" alt="© 2026 Roman Barta-Guillen" class="copy" /><a
+        href="mentions.html"
+        >Mentions légales</a
+      ><a href="contact.html">Me contacter</a>
+    </footer>
+  </body>
+</html>

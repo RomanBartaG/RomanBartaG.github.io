@@ -9,19 +9,24 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" type="image/svg" href="/img/Fichier 2.svg"/>
   </head>
   <body>
     <header>
       <a href="index.html" class="logo"><img src="img/logo.svg" alt="Accueil" /></a
       ><button
+        class="burger"
+        aria-label="Ouvrir le menu"
         aria-expanded="false"
         aria-controls="nav"
         onclick="this.setAttribute('aria-expanded', nav.classList.toggle('open'))"
       >
-        Menu
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
       <nav id="nav">
-        <a href="index.html">Accueil</a><a href="projets.html" aria-current="page">Mes Projets</a
+        <a href="projets.html" aria-current="page">Mes Projets</a
         ><a href="contact.html">Contact</a>
       </nav>
     </header>

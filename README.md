@@ -7,8 +7,8 @@
 4. Le site sera à l’adresse https://romanbartag.github.io/
 
 ## Activer le formulaire
-Envoyer un premier message depuis le site en ligne, puis cliquer sur le lien
-d’activation reçu à romanbg@orange.fr (regarder aussi les indésirables).
+1. Sur https://web3forms.com, demander une clé avec l’adresse romanbg@orange.fr.
+2. Dans `contact.html`, remplacer `VOTRE_CLE_WEB3FORMS` par la clé reçue.
 
 ## Fichiers
 - `*.html` : les pages

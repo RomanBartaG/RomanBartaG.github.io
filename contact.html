@@ -9,19 +9,24 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" type="image/svg" href="/img/Fichier 2.svg"/>
   </head>
   <body>
     <header>
       <a href="index.html" class="logo"><img src="img/logo.svg" alt="Accueil" /></a
       ><button
+        class="burger"
+        aria-label="Ouvrir le menu"
         aria-expanded="false"
         aria-controls="nav"
         onclick="this.setAttribute('aria-expanded', nav.classList.toggle('open'))"
       >
-        Menu
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
       <nav id="nav">
-        <a href="index.html">Accueil</a><a href="projets.html">Mes Projets</a
+        <a href="projets.html">Mes Projets</a
         ><a href="contact.html" aria-current="page">Contact</a>
       </nav>
     </header>
@@ -45,17 +50,15 @@
             /></a>
           </div>
         </div>
-        <form class="box" action="https://formsubmit.co/romanbg@orange.fr" method="POST">
-          <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio" /><input
-            type="text"
-            name="_honey"
-            class="honey"
-            tabindex="-1"
-            autocomplete="off"
-          /><label>Nom/Prénom<input name="Nom" required autocomplete="name" /></label
-          ><label>Email<input type="email" name="email" required autocomplete="email" /></label
-          ><label>Message<textarea name="Message" rows="8" required></textarea></label
-          ><button class="btn">Envoyez</button>
+        <form class="box" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="032f37f0-b1c5-4b43-87cc-5387f307af4d" />
+          <input type="hidden" name="subject" value="Nouveau message depuis le portfolio" />
+          <input type="checkbox" name="botcheck" class="honey" tabindex="-1" autocomplete="off" />
+
+          <label>Nom/Prénom<input name="name" required autocomplete="name" /></label>
+          <label>Email<input type="email" name="email" required autocomplete="email" /></label>
+          <label>Message<textarea name="message" rows="8" required></textarea></label>
+          <button class="btn">Envoyez</button>
         </form>
       </div>
     </main>

@@ -9,19 +9,24 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" type="image/svg" href="/img/Fichier 2.svg"/>
   </head>
   <body>
     <header>
       <a href="index.html" class="logo"><img src="img/logo.svg" alt="Accueil" /></a
       ><button
+        class="burger"
+        aria-label="Ouvrir le menu"
         aria-expanded="false"
         aria-controls="nav"
         onclick="this.setAttribute('aria-expanded', nav.classList.toggle('open'))"
       >
-        Menu
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
       <nav id="nav">
-        <a href="index.html" aria-current="page">Accueil</a><a href="projets.html">Mes Projets</a
+        <a href="projets.html">Mes Projets</a
         ><a href="contact.html">Contact</a>
       </nav>
     </header>
@@ -30,8 +35,8 @@
         <h1>Roman<br />Barta-Guillen</h1>
         <p>Etudiant en création numérique et design graphique</p>
         <div class="row">
-          <a class="btn" href="projets.html">Voir mes projets<i>→</i></a
-          ><a class="btn dark" href="contact.html">Me contacter<i>→</i></a>
+          <a class="btn" href="projets.html">Voir mes projets<img src="img/arrow.svg" alt="" /></a
+          ><a class="btn dark" href="contact.html">Me contacter<img src="img/arrow.svg" alt="" /></a>
         </div>
       </section>
       <h2>A propos</h2>
@@ -53,7 +58,7 @@
         </div>
       </div>
       <a class="btn big" href="cv.pdf" download="CV_Roman_Barta-Guillen.pdf"
-        >Télécharger mon CV ↑</a
+        >Télécharger mon CV <img src="img/upload.svg" alt="" /></a
       >
     </main>
     <footer>

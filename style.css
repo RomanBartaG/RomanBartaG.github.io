@@ -27,7 +27,7 @@ img {
   display: block;
 }
 :focus-visible {
-  outline: 3px solid #59db7a;
+  outline: 3px solid #069b2e;
 }
 header {
   background: #32363d;
@@ -56,7 +56,6 @@ nav a {
 nav a:hover {
   text-decoration: underline;
 }
-nav a:first-child,
 header button {
   display: none;
 }
@@ -201,8 +200,12 @@ figure,
 }
 .about .box {
   margin: 0;
-  height: 32.5rem;
-  padding: 2.8rem 2.8rem 1rem;
+  min-height: 32.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem 6rem;
+  font-size: 1.5rem;
 }
 .card {
   position: relative;
@@ -442,7 +445,7 @@ footer a:last-child {
   header button {
     display: block;
     background: #000;
-    color: #59db7a;
+    color: #069b2e;
     border: 0;
     border-radius: 0.7rem;
     padding: 0.8rem 1rem;
@@ -458,13 +461,12 @@ footer a:last-child {
   nav.open {
     display: flex;
   }
-  nav a,
-  nav a:first-child {
+  nav a {
     display: block;
     padding: 0.9rem 0;
     border-top: 1px solid #000;
     font-size: 1.1rem;
-    color: #59db7a;
+    color: #069b2e;
   }
   main {
     padding: 2rem 1.25rem 3rem;
@@ -485,7 +487,7 @@ footer a:last-child {
   }
   .hero > p {
     font-size: 1.25rem;
-    color: #59db7a;
+    color: #069b2e;
     margin-bottom: 2rem;
   }
   .row {
@@ -611,5 +613,64 @@ footer a:last-child {
   }
   footer a:last-child {
     margin: 0;
+  }
+}
+
+/* Ombre du prénom et icônes (valeurs de la maquette) */
+.hero h1 {
+  text-shadow: 0.375rem 0.375rem 0.25rem #069b2e;
+}
+.btn img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.big img {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+@media (max-width: 760px) {
+  /* Menu burger */
+  header button.burger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 3rem;
+    height: 3rem;
+    padding: 0 0.75rem;
+  }
+  .burger span {
+    height: 3px;
+    border-radius: 2px;
+    background: #069b2e;
+  }
+
+  .about .box {
+    min-height: 0;
+    padding: 1.5rem;
+    font-size: 1rem;
+  }
+
+  /* Formulaire */
+  form.box {
+    padding: 1.5rem;
+    min-width: 0;
+  }
+  input {
+    height: 3.25rem;
+  }
+  textarea {
+    height: 11rem;
+  }
+  form .btn {
+    width: 100%;
+    height: 3.75rem;
+    font-size: 1.25rem;
+    margin-top: 0.5rem;
+  }
+  .big img {
+    width: 1.5rem;
+    height: 1.5rem;
   }
 }
